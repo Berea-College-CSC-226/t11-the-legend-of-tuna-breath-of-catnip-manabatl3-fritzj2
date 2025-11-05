@@ -75,7 +75,7 @@ _Return to the Google Doc to continue the assignment._
     How do you know?
 
 ```
-    **Replace This Text With Your Response**
+   Player is inheriting from pygame.sprite.Sprite, this is written inside the paramater of the class and is called from super().__init__()
 ```
 
 3.b. Sprites need two attributes to function: A surface and a rectangle. The surface (implemented in a `Surface` 
@@ -85,27 +85,31 @@ _Return to the Google Doc to continue the assignment._
      and explain what each line does. 
 
 ```
-    **Replace This Text With Your Response**
+    The surface is initialized from the line:  self.surf = pygame.image.load('images/tuna.png').convert_alpha()
+        This line makes the image the surface and changes the format of the image using .convert_alpha()
+    The rectangle is initialized from the line: self.rect = self.surf.get_rect()
+        This line makes the rectangle susing the surface as the height and width.
 ```
 
 3.c. The `Player` class has only one method so far. Parse that code and docstring, and describe what it does:
 
 ```
-    **Replace This Text With Your Response**
+    This is the movement method, which checks if the player is holding a key down and if they are moves the character in that respective direction.
 ```
 
 3.d. Similarly, the `NPC` class in **t11_NPC.py** also inherits the `Sprite` class from **pygame**, 
      but it does a little more than our `Player` class. Compare the two classes, and identify/describe the differences:
 
 ```
-    **Replace This Text With Your Response**
+    The NPC moves own its own instead of by an input. It also has to find its own direction. It also cannot go through walls.
 ```
 
 3.e. Of particular interest is how we keep the `NPC` on the screen. Describe how we're using 
     the `self.rect` attribute in the `get_direction()` method to keep the `NPC` visible.  
 
 ```
-    **Replace This Text With Your Response**
+   It checks whether the sides of the rectangle is touching the edges of the screen and if so move away from the edge.
+   If it is not touching the border of the screen then it picks a random direction.
 ```
 
 _Return to the Google doc to continue the assignment._ 
