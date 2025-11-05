@@ -13,8 +13,8 @@ ___
 ```
     |                 | Monday | Wednesday | Friday |
     |-----------------|--------|-----------|--------|
-    | Driver          |        |           |        |
-    | Navigator       |        |           |        |
+    | Driver          |        |Julius     |        |
+    | Navigator       |        |Lindsay    |        |
     | Quality Control |        |           |        |
 ```
 
@@ -26,7 +26,12 @@ ___
     what each one represents:
 
 ```
-    **Replace This Text With Your Response**
+   NPC: Has the setup for the children class that it holds. It has things like directions and movement 
+   Good NPC: Currently has nothing but the parent functions within it.
+   Bad NPC: Currently intializes itself and then moves like a space invaders alien.
+   Player: Initializes any attributes it needs to, and allows the player to move by pressing the arrow keys.
+   Game: It starts pygame, then makes a screen, then makes a clock, and then makes the 2 npcs and the player.
+            Then it also contains the run method inside it where it continues the game until something is caught using a while loop.
 ```
 
 2.b. Look more closely at the **t11_game.py** file. There are 8 lines; identify if they are 
@@ -35,14 +40,14 @@ ___
     c) method calls to another class
 
 ```
-    self.size = 800, 600                              # **Replace This Text With Your Response**
-    self.running = True                               # **Replace This Text With Your Response**
-    pygame.init()                                     # **Replace This Text With Your Response**
-    self.screen = pygame.display.set_mode(self.size)  # **Replace This Text With Your Response**
-    self.clock = pygame.time.Clock()                  # **Replace This Text With Your Response**
-    self.player = Player(self.size)                   # **Replace This Text With Your Response**
-    self.good_npc = NPC(self.size)                    # **Replace This Text With Your Response**
-    self.screen.fill('#9CBEBA')                       # **Replace This Text With Your Response**
+    self.size = 800, 600                              # instance parameters
+    self.running = True                               # instance parameters
+    pygame.init()                                     # method calls to another class
+    self.screen = pygame.display.set_mode(self.size)  # method calls to another class
+    self.clock = pygame.time.Clock()                  # method calls to another class
+    self.player = Player(self.size)                   # method calls to another class
+    self.good_npc = NPC(self.size)                    # method calls to another class
+    self.screen.fill('#9CBEBA')                       # instance parameters
 ```
 
 2.c. Parse through the `run()` method of t11_game.py. In particular, note how the game handles 
@@ -54,7 +59,10 @@ ___
 In your own words, describe how the four items above are accomplished in the Game class:
 
 ```
-    **Replace This Text With Your Response**
+    a.) The game checks this within the while loop with pygame.sprite.spritecollide() which checks if the objects collide with one another.
+    b.) The player is moved when nothing collides and it calls the movement method from each of the objects.
+    c.) The self.screen.blit() will update the position of where the object is.
+    d.) The screen updates every time the pygame.display.update() method is called. Which occurs every frame, the game runs at 24 fps.
 ```
 
 _Return to the Google Doc to continue the assignment._
