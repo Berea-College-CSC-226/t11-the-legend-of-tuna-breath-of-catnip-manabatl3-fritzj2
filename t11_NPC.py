@@ -19,7 +19,7 @@ import pygame, random
 
 
 class NPC(pygame.sprite.Sprite):
-    move_distance = 10
+    move_distance = 15
     directions = ["north", "east", "south", "west"]
 
     def __init__(self, screen_size):
@@ -85,56 +85,8 @@ class Bad_NPC(NPC):
     def __init__(self, screen_size):
         super().__init__(screen_size)
         self.surf = pygame.image.load('images/whiskers.png').convert_alpha()
-        # self.surf.set_colorkey((255, 255, 255), pygame.RLEACCEL)
-        # self.rect = self.surf.get_rect()
-        # self.rect.move_ip(self.screen_size[0] // 4, self.screen_size[1] // 4)
-        # self.current_N_S = "south"
-
-    # def get_direction(self):
-    #     """
-    #     Keeps the NPC on the screen.
-    #
-    #     :return: None
-    #     """
-    #     if self.rect.bottom >= self.screen_size[1]:
-    #         if self.rect.left <= self.screen_size[0]//2:
-    #             self.path = "east"
-    #         else:
-    #             self.path = "west"
-    #     if self.rect.top <= 0:
-    #         if self.rect.left <= self.screen_size[0]//2:
-    #             self.path = "east"
-    #         else:
-    #             self.path = "west"
-    #     if self.rect.left <= 0 or self.rect.right >= self.screen_size[0]:
-    #         self.path = self.current_N_S
-    #     if self.rect.bottom >= self.screen_size[1]:
-    #         self.current_N_S = "north"
-    #         self.path = self.current_N_S
-    #     elif self.rect.top <= 0:
-    #         self.current_N_S = "south"
-    #         self.path = self.current_N_S
-
-
-
-    # def movement(self):
-    #     if self.path == "north":
-    #         self.rect.move_ip(0, -self.move_distance)
-    #         if random.random() > .55:
-    #             if self.rect.left <= self.screen_size[0] // 2:
-    #                 self.path = "east"
-    #             else:
-    #                 self.path = "west"
-    #     elif self.path == "south":
-    #         self.rect.move_ip(0, self.move_distance)
-    #         if random.random() > .55:
-    #             if self.rect.left <= self.screen_size[0] // 2:
-    #                 self.path = "east"
-    #             else:
-    #                 self.path = "west"
-    #     if self.path == "east":
-    #         self.rect.move_ip(self.move_distance, 0)
-    #     if self.path == "west":
-    #         self.rect.move_ip(-self.move_distance, 0)
+        self.surf.set_colorkey((255, 255, 255), pygame.RLEACCEL)
+        self.rect = self.surf.get_rect()
+        self.rect.move_ip(self.screen_size[0] // 4, self.screen_size[1] // 4)
 
         self.get_direction()

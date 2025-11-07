@@ -13,7 +13,7 @@ ___
 ```
     |                 | Monday | Wednesday | Friday |
     |-----------------|--------|-----------|--------|
-    | Driver          |        |Julius     |        |
+    | Driver          |        |Julius     |Lindsay |
     | Navigator       |        |Lindsay    |        |
     | Quality Control |        |           |        |
 ```
@@ -125,15 +125,17 @@ instead of an NPC. Debug any errors you get; the program should work, at this po
 4.a. How hard was it to create the child class, given the parent?
 
 ```
-    **Replace This Text With Your Response**
+    We can see the GoodNPC inheriting from the NPC with this code "class Good_NPC(NPC)". The solution to spawn Taco Cat as 
+    a good NPC is to set the cat to the GoodNPC class "self.tacocat = Good_NPC(self.size)".
+    
 ```
 
-The parent class `NPC` currently holds attributes, like the image used, which are actually more specific to 
+(a) The parent class `NPC` currently holds attributes, like the image used, which are actually more specific to 
 `Good_NPC` now. Refactor the code so that you can indicate the image for Good_NPCs and Evil NPCs (coming next)
 inside the child classes, instead of the parent class. There are multiple ways to accomplish this; discuss with your 
 partner first how you would like to approach this problem. 
 
-Next, implement another new class called `Bad_NPC` (again, you can do this in the **t11_NPC.py** 
+(b) Next, implement another new class called `Bad_NPC` (again, you can do this in the **t11_NPC.py** 
 file, or create a new file; your choice). Our bad NPC (Whiskers) is going to march around the screen in a different way
 than our friend Taco Cat; he should move like a Boustrophedon, working his way across the entire screen, before 
 moving up or down. Because this NPCs movement is significantly different from the Good NPCs movement, we should 
@@ -146,7 +148,14 @@ make a design choice. We could:
      choice, and why, below: 
 
 ```
-    **Replace This Text With Your Response**
+   (a) Using the solution given to us we can see this code "self.surf = pygame.image.load('images/tacocat.png').convert_alpha()" 
+   which indicates which image is for the Good_NPC and which is for the Bad_NPC "self.surf = pygame.image.load('images/whiskers.png').convert_alpha()".
+   All it's changing is which specific png is for which NPC.
+   
+   (b) We implemented our change of the game into the way the Bad_NPC moves because we thought it wasn't challenging enough, so our solution was to
+   have the Bad_NPC move randomly like the Good_NPC. This then makes the Bad_NPC less prodictable with the Player which we erased the def directions and def 
+   movements to make this change. 
+
 ```
 
 Finally, we need to create our enemy, Whiskers. Update **t11_game.py** to:
@@ -164,5 +173,6 @@ Finally, we need to create our enemy, Whiskers. Update **t11_game.py** to:
     How did you overcome them?
 
 ```
-    **Replace This Text With Your Response**
+    We didn't get to really work on this due to the solution branch given to us in the beginning but it did take a while trying to understand how
+    the code works while also implementing the pygame functions. 
 ```

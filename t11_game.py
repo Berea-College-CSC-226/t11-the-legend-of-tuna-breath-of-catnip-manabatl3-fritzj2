@@ -1,6 +1,6 @@
 ######################################################################
-# Author: Dr. Scott Heggen        TODO: Change this to your names
-# Username: heggens               TODO: Change this to your usernames
+# Authors: Lindsay M and Julius F
+# Username: manabatl3, fritzj2
 #
 # Assignment: T11: The Legend of Tuna: Breath of Catnip
 #
